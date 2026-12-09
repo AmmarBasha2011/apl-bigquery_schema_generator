@@ -1,20 +1,20 @@
 {
-  "name": "bigquery_schema_generator",
-  "package": "bigquery-schema-generator",
-  "version": "1.0.0",
-  "title": "مكتبة bigquery_schema_generator — مكتبة bigquery_schema_generator للغة APL للغة APL",
-  "description": "مكتبة bigquery_schema_generator للغة APL. كلمات عربية للغة APL تلف حزمة bigquery_schema_generator.",
-  "entry": "bigquery_schema_generator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bigquery-schema-generator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bigquery_schema_generator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bigquery_schema_generator"
+ "name": "bigquery_schema_generator",
+ "package": "bigquery-schema-generator",
+ "version": "1.0.0",
+ "title": "مكتبة bigquery_schema_generator للغة APL",
+ "description": "مكتبة bigquery_schema_generator للغة APL. كلمات عربية للغة APL تلف حزمة bigquery_schema_generator.",
+ "entry": "bigquery_schema_generator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bigquery-schema-generator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bigquery_schema_generator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bigquery_schema_generator"
 }
